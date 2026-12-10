@@ -9,11 +9,11 @@
   "attribution_model": "LAST_NON_DIRECT_CLICK (ShopifyQL Sales default)",
   "note": "实时渠道归因 · Shopify 原生维度 · 未使用UTM反推",
   "total": {
-    "total_sales": 2251.86,
-    "net_sales": 2155.77,
-    "orders": 21,
-    "aov": 107.23,
-    "sessions": 2833
+    "total_sales": 2571.73,
+    "net_sales": 2466.16,
+    "orders": 23,
+    "aov": 111.81,
+    "sessions": 2890
   },
   "channels": [
     {
@@ -24,8 +24,8 @@
       "net_sales": 950.69,
       "orders": 6,
       "aov": 161.44,
-      "sessions": 987,
-      "conversion_rate": 0.0061
+      "sessions": 1000,
+      "conversion_rate": 0.007
     },
     {
       "referring_channel": "google",
@@ -35,8 +35,19 @@
       "net_sales": 507.48,
       "orders": 8,
       "aov": 67.51,
-      "sessions": 655,
-      "conversion_rate": 0.0122
+      "sessions": 678,
+      "conversion_rate": 0.0118
+    },
+    {
+      "referring_channel": "Unattributed",
+      "traffic_type": "Unknown",
+      "referring_platform": "Unknown",
+      "total_sales": 347.08,
+      "net_sales": 328.96,
+      "orders": 3,
+      "aov": 115.69,
+      "sessions": 0,
+      "conversion_rate": null
     },
     {
       "referring_channel": "chatgpt",
@@ -46,8 +57,8 @@
       "net_sales": 250.82,
       "orders": 2,
       "aov": 134.06,
-      "sessions": 16,
-      "conversion_rate": 0.0625
+      "sessions": 17,
+      "conversion_rate": 0.0588
     },
     {
       "referring_channel": "shopera",
@@ -68,8 +79,8 @@
       "net_sales": 110.65,
       "orders": 2,
       "aov": 63.52,
-      "sessions": 242,
-      "conversion_rate": 0.0083
+      "sessions": 243,
+      "conversion_rate": 0.0082
     },
     {
       "referring_channel": "shopify",
@@ -83,17 +94,6 @@
       "conversion_rate": 0.0
     },
     {
-      "referring_channel": "Unattributed",
-      "traffic_type": "Unknown",
-      "referring_platform": "Unknown",
-      "total_sales": 27.21,
-      "net_sales": 18.57,
-      "orders": 1,
-      "aov": 27.21,
-      "sessions": 0,
-      "conversion_rate": null
-    },
-    {
       "referring_channel": "bonjourdesir",
       "traffic_type": "paid",
       "referring_platform": "awin",
@@ -101,7 +101,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 238,
+      "sessions": 244,
       "conversion_rate": 0.0
     },
     {
@@ -112,8 +112,8 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 161,
-      "conversion_rate": 0.0062
+      "sessions": 164,
+      "conversion_rate": 0.0061
     },
     {
       "referring_channel": "unknown",
@@ -134,7 +134,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 79,
+      "sessions": 80,
       "conversion_rate": 0.0
     },
     {
@@ -145,7 +145,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 44,
+      "sessions": 46,
       "conversion_rate": 0.0
     },
     {
@@ -167,7 +167,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 35,
+      "sessions": 36,
       "conversion_rate": 0.0
     },
     {
@@ -178,7 +178,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 31,
+      "sessions": 34,
       "conversion_rate": 0.0
     },
     {
@@ -189,7 +189,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 25,
+      "sessions": 27,
       "conversion_rate": 0.0
     },
     {
@@ -358,6 +358,17 @@
       "conversion_rate": 0.0
     },
     {
+      "referring_channel": "duckduckgo",
+      "traffic_type": "paid",
+      "referring_platform": "microsoft",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "aov": 0,
+      "sessions": 3,
+      "conversion_rate": 0.0
+    },
+    {
       "referring_channel": "chatgpt.com看下下面的安装指南",
       "traffic_type": "paid",
       "referring_platform": "chatgpt.com看下下面的安装指南",
@@ -427,17 +438,6 @@
       "referring_channel": "youtube",
       "traffic_type": "paid",
       "referring_platform": "uppromote",
-      "total_sales": 0,
-      "net_sales": 0,
-      "orders": 0,
-      "aov": 0,
-      "sessions": 2,
-      "conversion_rate": 0.0
-    },
-    {
-      "referring_channel": "duckduckgo",
-      "traffic_type": "paid",
-      "referring_platform": "microsoft",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -760,21 +760,28 @@
       "total_sales": 968.67,
       "net_sales": 950.69,
       "orders": 6,
-      "sessions": 987
+      "sessions": 1000
     },
     {
       "referring_channel": "google",
       "total_sales": 667.11,
       "net_sales": 618.13,
       "orders": 10,
-      "sessions": 900
+      "sessions": 924
+    },
+    {
+      "referring_channel": "Unattributed",
+      "total_sales": 347.08,
+      "net_sales": 328.96,
+      "orders": 3,
+      "sessions": 0
     },
     {
       "referring_channel": "chatgpt",
       "total_sales": 268.12,
       "net_sales": 250.82,
       "orders": 2,
-      "sessions": 16
+      "sessions": 17
     },
     {
       "referring_channel": "shopera",
@@ -791,25 +798,18 @@
       "sessions": 6
     },
     {
-      "referring_channel": "Unattributed",
-      "total_sales": 27.21,
-      "net_sales": 18.57,
-      "orders": 1,
-      "sessions": 0
-    },
-    {
       "referring_channel": "bonjourdesir",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 240
+      "sessions": 246
     },
     {
       "referring_channel": "facebook",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 241
+      "sessions": 245
     },
     {
       "referring_channel": "unknown",
@@ -823,7 +823,7 @@
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 44
+      "sessions": 46
     },
     {
       "referring_channel": "partnerboost",
@@ -837,21 +837,21 @@
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 36
+      "sessions": 37
     },
     {
       "referring_channel": "theaiaffiliates",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 31
+      "sessions": 34
     },
     {
       "referring_channel": "bing",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 29
+      "sessions": 31
     },
     {
       "referring_channel": "tiktok",
@@ -945,18 +945,18 @@
       "sessions": 3
     },
     {
+      "referring_channel": "duckduckgo",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "sessions": 5
+    },
+    {
       "referring_channel": "chatgpt.com看下下面的安装指南",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
       "sessions": 2
-    },
-    {
-      "referring_channel": "duckduckgo",
-      "total_sales": 0,
-      "net_sales": 0,
-      "orders": 0,
-      "sessions": 4
     },
     {
       "referring_channel": "uther-pdo",
@@ -1098,27 +1098,27 @@
       "total_sales": 968.67,
       "net_sales": 950.69,
       "orders": 6,
-      "sessions": 987
+      "sessions": 1000
     },
     {
       "traffic_type": "paid",
       "total_sales": 805.06,
       "net_sales": 772.47,
       "orders": 9,
-      "sessions": 1381
+      "sessions": 1421
     },
     {
       "traffic_type": "organic",
       "total_sales": 450.92,
       "net_sales": 414.04,
       "orders": 5,
-      "sessions": 417
+      "sessions": 421
     },
     {
       "traffic_type": "Unknown",
-      "total_sales": 27.21,
-      "net_sales": 18.57,
-      "orders": 1,
+      "total_sales": 347.08,
+      "net_sales": 328.96,
+      "orders": 3,
       "sessions": 0
     },
     {
@@ -1172,7 +1172,7 @@
     },
     {
       "hour": "2026-12-10T15:00:00Z",
-      "orders": 0
+      "orders": 2
     },
     {
       "hour": "2026-12-10T16:00:00Z",
@@ -1227,7 +1227,7 @@
       "orders": 0
     }
   ],
-  "updated_at": "2026-12-10 15:13:29",
+  "updated_at": "2026-12-10 15:23:17",
   "channel_count": 67,
   "data_source": "shopifyql sales + sessions"
 }
