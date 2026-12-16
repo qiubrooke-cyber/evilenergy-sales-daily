@@ -9,13 +9,24 @@
   "attribution_model": "LAST_NON_DIRECT_CLICK (ShopifyQL Sales default)",
   "note": "实时渠道归因 · Shopify 原生维度 · 未使用UTM反推",
   "total": {
-    "total_sales": 2296.28,
-    "net_sales": 2093.33,
-    "orders": 27,
-    "aov": 85.05,
-    "sessions": 4069
+    "total_sales": 2900.46,
+    "net_sales": 2667.51,
+    "orders": 31,
+    "aov": 93.56,
+    "sessions": 4178
   },
   "channels": [
+    {
+      "referring_channel": "Unattributed",
+      "traffic_type": "Unknown",
+      "referring_platform": "Unknown",
+      "total_sales": 813.13,
+      "net_sales": 763.49,
+      "orders": 6,
+      "aov": 135.52,
+      "sessions": 0,
+      "conversion_rate": null
+    },
     {
       "referring_channel": "google",
       "traffic_type": "paid",
@@ -24,8 +35,8 @@
       "net_sales": 473.71,
       "orders": 11,
       "aov": 47.73,
-      "sessions": 529,
-      "conversion_rate": 0.0151
+      "sessions": 547,
+      "conversion_rate": 0.0146
     },
     {
       "referring_channel": "bing",
@@ -46,8 +57,8 @@
       "net_sales": 359.99,
       "orders": 5,
       "aov": 78.32,
-      "sessions": 1871,
-      "conversion_rate": 0.0032
+      "sessions": 1923,
+      "conversion_rate": 0.0047
     },
     {
       "referring_channel": "facebook",
@@ -57,8 +68,8 @@
       "net_sales": 340.0,
       "orders": 1,
       "aov": 375.7,
-      "sessions": 217,
-      "conversion_rate": 0.0046
+      "sessions": 220,
+      "conversion_rate": 0.0045
     },
     {
       "referring_channel": "cartsee",
@@ -68,19 +79,8 @@
       "net_sales": 292.78,
       "orders": 1,
       "aov": 309.91,
-      "sessions": 23,
-      "conversion_rate": 0.0435
-    },
-    {
-      "referring_channel": "Unattributed",
-      "traffic_type": "Unknown",
-      "referring_platform": "Unknown",
-      "total_sales": 208.95,
-      "net_sales": 189.31,
-      "orders": 2,
-      "aov": 104.47,
-      "sessions": 0,
-      "conversion_rate": null
+      "sessions": 24,
+      "conversion_rate": 0.0417
     },
     {
       "referring_channel": "shopify",
@@ -112,8 +112,8 @@
       "net_sales": 19.81,
       "orders": 1,
       "aov": 28.51,
-      "sessions": 216,
-      "conversion_rate": 0.0093
+      "sessions": 222,
+      "conversion_rate": 0.0135
     },
     {
       "referring_channel": "facebook",
@@ -123,8 +123,8 @@
       "net_sales": 1.68,
       "orders": 1,
       "aov": 8.67,
-      "sessions": 398,
-      "conversion_rate": 0.0025
+      "sessions": 411,
+      "conversion_rate": 0.0024
     },
     {
       "referring_channel": "bonjourdesir",
@@ -134,7 +134,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 253,
+      "sessions": 256,
       "conversion_rate": 0.0
     },
     {
@@ -145,7 +145,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 176,
+      "sessions": 180,
       "conversion_rate": 0.0
     },
     {
@@ -193,6 +193,17 @@
       "conversion_rate": 0.0
     },
     {
+      "referring_channel": "instagram",
+      "traffic_type": "paid",
+      "referring_platform": "meta",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "aov": 0,
+      "sessions": 30,
+      "conversion_rate": 0.0
+    },
+    {
       "referring_channel": "chatgpt",
       "traffic_type": "organic",
       "referring_platform": "openai",
@@ -201,17 +212,6 @@
       "orders": 0,
       "aov": 0,
       "sessions": 29,
-      "conversion_rate": 0.0
-    },
-    {
-      "referring_channel": "instagram",
-      "traffic_type": "paid",
-      "referring_platform": "meta",
-      "total_sales": 0,
-      "net_sales": 0,
-      "orders": 0,
-      "aov": 0,
-      "sessions": 27,
       "conversion_rate": 0.0
     },
     {
@@ -233,7 +233,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 17,
+      "sessions": 18,
       "conversion_rate": 0.0
     },
     {
@@ -259,9 +259,9 @@
       "conversion_rate": 0.0
     },
     {
-      "referring_channel": "duckduckgo",
-      "traffic_type": "organic",
-      "referring_platform": "duckduckgo",
+      "referring_channel": "threads",
+      "traffic_type": "paid",
+      "referring_platform": "meta",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -270,9 +270,9 @@
       "conversion_rate": 0.0
     },
     {
-      "referring_channel": "threads",
-      "traffic_type": "paid",
-      "referring_platform": "meta",
+      "referring_channel": "duckduckgo",
+      "traffic_type": "organic",
+      "referring_platform": "duckduckgo",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -288,18 +288,7 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 5,
-      "conversion_rate": 0.0
-    },
-    {
-      "referring_channel": "furfrolic",
-      "traffic_type": "paid",
-      "referring_platform": "awin",
-      "total_sales": 0,
-      "net_sales": 0,
-      "orders": 0,
-      "aov": 0,
-      "sessions": 4,
+      "sessions": 6,
       "conversion_rate": 0.0
     },
     {
@@ -321,7 +310,18 @@
       "net_sales": 0,
       "orders": 0,
       "aov": 0,
-      "sessions": 3,
+      "sessions": 4,
+      "conversion_rate": 0.0
+    },
+    {
+      "referring_channel": "furfrolic",
+      "traffic_type": "paid",
+      "referring_platform": "awin",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "aov": 0,
+      "sessions": 4,
       "conversion_rate": 0.0
     },
     {
@@ -358,17 +358,6 @@
       "conversion_rate": 0.0
     },
     {
-      "referring_channel": "lingxing",
-      "traffic_type": "organic",
-      "referring_platform": "lingxing",
-      "total_sales": 0,
-      "net_sales": 0,
-      "orders": 0,
-      "aov": 0,
-      "sessions": 2,
-      "conversion_rate": 0.0
-    },
-    {
       "referring_channel": "aliyun",
       "traffic_type": "organic",
       "referring_platform": "aliyun",
@@ -380,9 +369,9 @@
       "conversion_rate": 0.0
     },
     {
-      "referring_channel": "lvlnk",
-      "traffic_type": "paid",
-      "referring_platform": "awin",
+      "referring_channel": "lingxing",
+      "traffic_type": "organic",
+      "referring_platform": "lingxing",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -394,6 +383,17 @@
       "referring_channel": "instagram",
       "traffic_type": "organic",
       "referring_platform": "meta",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "aov": 0,
+      "sessions": 2,
+      "conversion_rate": 0.0
+    },
+    {
+      "referring_channel": "lvlnk",
+      "traffic_type": "paid",
+      "referring_platform": "awin",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -435,9 +435,9 @@
       "conversion_rate": 0.0
     },
     {
-      "referring_channel": "amazon-adsystem",
+      "referring_channel": "youtube",
       "traffic_type": "paid",
-      "referring_platform": "microsoft",
+      "referring_platform": "uppromote",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -447,6 +447,17 @@
     },
     {
       "referring_channel": "google",
+      "traffic_type": "paid",
+      "referring_platform": "impact",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "aov": 0,
+      "sessions": 1,
+      "conversion_rate": 0.0
+    },
+    {
+      "referring_channel": "bing",
       "traffic_type": "paid",
       "referring_platform": "impact",
       "total_sales": 0,
@@ -471,6 +482,17 @@
       "referring_channel": "weather",
       "traffic_type": "paid",
       "referring_platform": "google",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "aov": 0,
+      "sessions": 1,
+      "conversion_rate": 0.0
+    },
+    {
+      "referring_channel": "snapchat",
+      "traffic_type": "paid",
+      "referring_platform": "snapchat",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -677,9 +699,9 @@
       "conversion_rate": 0.0
     },
     {
-      "referring_channel": "youtube",
+      "referring_channel": "amazon-adsystem",
       "traffic_type": "paid",
-      "referring_platform": "uppromote",
+      "referring_platform": "microsoft",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -695,52 +717,52 @@
       "net_sales": -205.2,
       "orders": 0,
       "aov": 0,
-      "sessions": 11,
+      "sessions": 12,
       "conversion_rate": 0.0
     }
   ],
   "channel_rollup": [
     {
+      "referring_channel": "Unattributed",
+      "total_sales": 813.13,
+      "net_sales": 763.49,
+      "orders": 6,
+      "sessions": 0
+    },
+    {
       "referring_channel": "google",
       "total_sales": 553.57,
       "net_sales": 493.52,
       "orders": 12,
-      "sessions": 758
+      "sessions": 782
     },
     {
       "referring_channel": "bing",
       "total_sales": 412.15,
       "net_sales": 379.27,
       "orders": 2,
-      "sessions": 21
+      "sessions": 23
     },
     {
       "referring_channel": "direct",
       "total_sales": 391.61,
       "net_sales": 359.99,
       "orders": 5,
-      "sessions": 1871
+      "sessions": 1923
     },
     {
       "referring_channel": "facebook",
       "total_sales": 384.37,
       "net_sales": 341.68,
       "orders": 2,
-      "sessions": 616
+      "sessions": 632
     },
     {
       "referring_channel": "cartsee",
       "total_sales": 309.91,
       "net_sales": 292.78,
       "orders": 1,
-      "sessions": 23
-    },
-    {
-      "referring_channel": "Unattributed",
-      "total_sales": 208.95,
-      "net_sales": 189.31,
-      "orders": 2,
-      "sessions": 0
+      "sessions": 24
     },
     {
       "referring_channel": "shopify",
@@ -761,14 +783,14 @@
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 253
+      "sessions": 256
     },
     {
       "referring_channel": "snapchat",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 177
+      "sessions": 182
     },
     {
       "referring_channel": "theaiaffiliates",
@@ -799,18 +821,18 @@
       "sessions": 49
     },
     {
+      "referring_channel": "instagram",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "sessions": 34
+    },
+    {
       "referring_channel": "chatgpt",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
       "sessions": 29
-    },
-    {
-      "referring_channel": "instagram",
-      "total_sales": 0,
-      "net_sales": 0,
-      "orders": 0,
-      "sessions": 31
     },
     {
       "referring_channel": "uther-pdo",
@@ -824,14 +846,7 @@
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 21
-    },
-    {
-      "referring_channel": "duckduckgo",
-      "total_sales": 0,
-      "net_sales": 0,
-      "orders": 0,
-      "sessions": 8
+      "sessions": 22
     },
     {
       "referring_channel": "threads",
@@ -841,11 +856,11 @@
       "sessions": 7
     },
     {
-      "referring_channel": "furfrolic",
+      "referring_channel": "duckduckgo",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 4
+      "sessions": 8
     },
     {
       "referring_channel": "pushowl",
@@ -859,7 +874,14 @@
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
-      "sessions": 3
+      "sessions": 4
+    },
+    {
+      "referring_channel": "furfrolic",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "sessions": 4
     },
     {
       "referring_channel": "linktr",
@@ -869,14 +891,14 @@
       "sessions": 3
     },
     {
-      "referring_channel": "lingxing",
+      "referring_channel": "aliyun",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
       "sessions": 2
     },
     {
-      "referring_channel": "aliyun",
+      "referring_channel": "lingxing",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -905,13 +927,6 @@
     },
     {
       "referring_channel": "gemini",
-      "total_sales": 0,
-      "net_sales": 0,
-      "orders": 0,
-      "sessions": 1
-    },
-    {
-      "referring_channel": "amazon-adsystem",
       "total_sales": 0,
       "net_sales": 0,
       "orders": 0,
@@ -1002,11 +1017,18 @@
       "sessions": 1
     },
     {
+      "referring_channel": "amazon-adsystem",
+      "total_sales": 0,
+      "net_sales": 0,
+      "orders": 0,
+      "sessions": 1
+    },
+    {
       "referring_channel": "gmail",
       "total_sales": -222.13,
       "net_sales": -205.2,
       "orders": 0,
-      "sessions": 14
+      "sessions": 15
     }
   ],
   "traffic_rollup": [
@@ -1015,28 +1037,28 @@
       "total_sales": 1099.88,
       "net_sales": 1004.44,
       "orders": 16,
-      "sessions": 1456
+      "sessions": 1499
+    },
+    {
+      "traffic_type": "Unknown",
+      "total_sales": 813.13,
+      "net_sales": 763.49,
+      "orders": 6,
+      "sessions": 0
     },
     {
       "traffic_type": "organic",
       "total_sales": 595.84,
       "net_sales": 539.59,
       "orders": 4,
-      "sessions": 679
+      "sessions": 693
     },
     {
       "traffic_type": "direct",
       "total_sales": 391.61,
       "net_sales": 359.99,
       "orders": 5,
-      "sessions": 1871
-    },
-    {
-      "traffic_type": "Unknown",
-      "total_sales": 208.95,
-      "net_sales": 189.31,
-      "orders": 2,
-      "sessions": 0
+      "sessions": 1923
     },
     {
       "traffic_type": "unknown",
@@ -1085,7 +1107,7 @@
     },
     {
       "hour": "2026-12-16T14:00:00Z",
-      "orders": 3
+      "orders": 7
     },
     {
       "hour": "2026-12-16T15:00:00Z",
@@ -1144,7 +1166,7 @@
       "orders": 0
     }
   ],
-  "updated_at": "2026-12-16 14:43:14",
-  "channel_count": 62,
+  "updated_at": "2026-12-16 14:53:26",
+  "channel_count": 64,
   "data_source": "shopifyql sales + sessions"
 }
