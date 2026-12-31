@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 00:42:22",
+  "updated_at": "2026-12-31 00:52:17",
   "updated_at_timezone": "EST (UTC-5)",
   "is_realtime": true,
   "current_hour": 0,
@@ -11,22 +11,22 @@
     "dst_name": "EST"
   },
   "kpi": {
-    "total_orders": 3,
-    "total_revenue": 234.4,
-    "total_tax": 17.39,
+    "total_orders": 4,
+    "total_revenue": 386.2,
+    "total_tax": 29.3,
     "total_shipping": 13.98,
-    "total_discounts": 0.0,
-    "net_sales": 203.03,
-    "gross_sales": 203.03,
+    "total_discounts": 23.99,
+    "net_sales": 342.92,
+    "gross_sales": 366.91,
     "returns": 0.0,
-    "avg_order_value": 78.13,
-    "total_customers": 3,
-    "new_customers": 1,
+    "avg_order_value": 96.55,
+    "total_customers": 4,
+    "new_customers": 2,
     "returning_customers": 2,
-    "new_customer_rate": 33.3
+    "new_customer_rate": 50.0
   },
   "hourly_orders": [
-    3,
+    4,
     0,
     0,
     0,
@@ -52,6 +52,12 @@
     0
   ],
   "top_products": [
+    {
+      "title": "EVIL ENERGY 92MM Mechanical Throttle Body for LSX LS1 LS2 LS3 LS6 LS7 for GM Gen III with IAC 4 Bolt",
+      "sku": "EVIS20-00065BK-000-L",
+      "qty": 1,
+      "revenue": 159.99
+    },
     {
       "title": "EVIL ENERGY 2 Kit 6AN 8AN 10AN Fuel Line Kit 40FT with 24PCS Fitting Kit, Nylon Braided CPE Fuel Line Hose",
       "sku": "EVKT10216BK",
@@ -79,10 +85,18 @@
     {
       "title": "Worry-Free Purchase",
       "sku": "SEEL-WFP",
+      "qty": 2,
+      "revenue": 5.37
+    },
+    {
+      "title": "Christmas Car Sticker $0.1 Flash Sale",
+      "sku": "EVJN-PM01-00008004",
       "qty": 1,
-      "revenue": 1.58
+      "revenue": 0.1
     }
   ],
-  "discount_codes": [],
+  "discount_codes": [
+    "EEHCR15"
+  ],
   "data_source": "shopifyql"
 }
